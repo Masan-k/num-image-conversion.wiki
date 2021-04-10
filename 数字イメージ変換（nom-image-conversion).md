@@ -30,5 +30,9 @@ https://masan-k.github.io/num-image-conversion/
 　　　　　　AVG: 過去３回の中、平均回答時間（秒）  
 　　　　　WORST: 過去３回の中、最も遅く回答した時間（秒）  
 
+# Tips
+・「TARGET」の「RANDOM 30」の出題される数値は以下のとおり  
+　　「AVG」の大きい数値（１０問）、「LATEST」の大きい数値（１０問）、「COUNT」の小さい数値（１０問）  
+
 # 開発で使ったライブラリ  
 - dexie.js
